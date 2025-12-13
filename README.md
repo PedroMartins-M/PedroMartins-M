@@ -61,7 +61,7 @@ Busco minha **primeira oportunidade na área de TI**, nas áreas de desenvolvime
 ## 📫 Contato
 
 - **E-mail:** pedromartinsss996@gmail.com  
-- **GitHub:** github.com/PedroMartins-M  
+- **GitHub:** https://github.com/PedroMartins-M  
 - **LinkedIn:** https://www.linkedin.com/in/pedro-martins
 
 ---
